@@ -12,7 +12,7 @@ public class YbzbApplication {
 
     public static void main(String[] args) {
         SpringApplication.run(YbzbApplication.class, args);
-        System.out.println("\n>>> 起来了： http://localhost:8088/hello");
+        System.out.println("\n>>> 起来了0-0，0-0： http://localhost:8088/hello");
         System.out.println(">>> H2 控制台： http://localhost:8088/h2-console （JDBC URL: jdbc:h2:mem:yb，用户 sa，密码空）\n");
     }
 }
